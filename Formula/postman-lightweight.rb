@@ -5,10 +5,10 @@ class PostmanLightweight < Formula
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/lamminhthien-org/postman-lightweight-rust-tauri/releases/download/v1.0.2/Postman Lightweight_1.0.2_aarch64.AppImage"
+      url "https://github.com/lamminhthien-org/postman-lightweight-rust-tauri/releases/download/v1.0.2/Postman.Lightweight_1.0.2_aarch64.AppImage"
       sha256 "164908e49b4b6257588055604660de887a0723475deeb20c82e7b2436eef9e28"
     elsif Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/lamminhthien-org/postman-lightweight-rust-tauri/releases/download/v1.0.2/Postman Lightweight_1.0.2_amd64.AppImage"
+      url "https://github.com/lamminhthien-org/postman-lightweight-rust-tauri/releases/download/v1.0.2/Postman.Lightweight_1.0.2_amd64.AppImage"
       sha256 "4dc5b4a65037d062c046b58d0ed089369571640ac1566659b9a5a12ac9d87405"
     end
   end

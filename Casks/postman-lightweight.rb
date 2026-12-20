@@ -1,11 +1,11 @@
 cask "postman-lightweight" do
   arch arm: "aarch64", intel: "x64"
 
-  version "1.3.0"
-  sha256 arm:   "dab4fb05ea93a9ded1f688b64c1bd365fefed317afac110cce837d9d28341af3",
-         intel: "b01be73c038e9bcdedb89664dac8541af5e02c0a86b9384fc633ed614751d94a"
+  version "1.2.0"
+  sha256 arm:   "82d12b3ff96154b177c393b6b2634188f43348fde5749f4c11de895c81d71da4",
+         intel: "be52c4cf05f1ef4350590948bd68554b2b4630738fb28fe959e76d4f88145f5a"
 
-  url "https://github.com/lamminhthien-org/postman-lightweight-rust-tauri/releases/download/v1.3.0/Postman.Lightweight_#{version}_#{arch}.dmg"
+  url "https://github.com/lamminhthien-org/postman-lightweight-rust-tauri/releases/download/v1.2.0/Postman.Lightweight_#{version}_#{arch}.dmg"
   name "Postman Lightweight"
   desc "Lightweight Tauri wrapper for Postman Web with a native Rust localhost/CORS proxy bridge"
   homepage "https://github.com/lamminhthien-org/postman-lightweight-rust-tauri"

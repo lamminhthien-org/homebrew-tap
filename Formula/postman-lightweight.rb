@@ -1,15 +1,15 @@
 class PostmanLightweight < Formula
   desc "Lightweight Tauri wrapper for Postman Web with a native Rust localhost/CORS proxy bridge"
   homepage "https://github.com/lamminhthien-org/postman-lightweight-rust-tauri"
-  version "1.2.0"
+  version "1.4.0"
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/lamminhthien-org/postman-lightweight-rust-tauri/releases/download/v1.2.0/Postman.Lightweight_1.2.0_aarch64.AppImage"
-      sha256 "db0f77266c823fa074829abce570f05bfc180ba453fda30b257b8e58d6cab977"
+      url "https://github.com/lamminhthien-org/postman-lightweight-rust-tauri/releases/download/v1.4.0/Postman.Lightweight_1.4.0_aarch64.AppImage"
+      sha256 "536c523a903d38d16017429bbae03f6575f8ce5f0b067bbb99e9907f07cc2e5a"
     elsif Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/lamminhthien-org/postman-lightweight-rust-tauri/releases/download/v1.2.0/Postman.Lightweight_1.2.0_amd64.AppImage"
-      sha256 "6916015f4484fa28d8b91a8e24ed319e065bd0ed6db8e6a19e29c8fea71f6c35"
+      url "https://github.com/lamminhthien-org/postman-lightweight-rust-tauri/releases/download/v1.4.0/Postman.Lightweight_1.4.0_amd64.AppImage"
+      sha256 "4b709273c51cd2c950bbefb66a44f4a3b4a8a128c2684fba9a46c3ba67d78c28"
     end
   end
 

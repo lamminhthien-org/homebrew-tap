@@ -1,19 +1,19 @@
 class GitStudio < Formula
   desc "Fast, cross-platform Git client built with Rust & Tauri v2"
   homepage "https://github.com/lamminhthien-org/git_studio_rust_tauri"
-  version "1.1.11"
+  version "1.1.12a"
 
   depends_on :linux
 
   on_linux do
     on_intel do
-      url "https://github.com/lamminhthien-org/git_studio_rust_tauri/releases/download/v#{version}/Git-Studio_#{version}_linux_amd64.AppImage"
-      sha256 "6a9cd1348eab59f5297425157ec57fe0a61dacd347109391358982fd879a7846"
+      url "https://github.com/lamminhthien-org/git_studio_rust_tauri/releases/download/v#{version}/Git-Studio_1.1.12_linux_amd64.AppImage"
+      sha256 "420c460a3e3158b8eb5b0789a8ee617da69ac5dd9a39e81f246332edbe1b6888"
     end
 
     on_arm do
-      url "https://github.com/lamminhthien-org/git_studio_rust_tauri/releases/download/v#{version}/Git-Studio_#{version}_linux_arm64.AppImage"
-      sha256 "a019c9cbfc272473072c5b737a166e2328cdb5004fe7e4a29b789e6809007686"
+      url "https://github.com/lamminhthien-org/git_studio_rust_tauri/releases/download/v#{version}/Git-Studio_1.1.12_linux_arm64.AppImage"
+      sha256 "d83af8408a89072ee138bc1ffbfcb8aebd43f7eae929ab3c90652da933be4a45"
     end
   end
 

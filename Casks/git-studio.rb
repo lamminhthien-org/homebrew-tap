@@ -1,11 +1,11 @@
 cask "git-studio" do
   arch arm: "arm64", intel: "amd64"
 
-  version "1.1.11"
-  sha256 arm:   "5625729a6a74a592a7e3183228374179bf2b52486dc21119b4a6b224bf61e61c",
-         intel: "d05a5b3cd9d707f5376a27f9682e445e9192c8f6e4f857074d13abf01262eaf6"
+  version "1.1.12a"
+  sha256 arm:   "2c503ffbd7b88036722f7aab3b3a5aca471d127ab333c53fc2e43d8f6a61a484",
+         intel: "4612f2e742e71c9d9ca301cc394e7c98b01c2facb891b490eec76d22e9bb25fd"
 
-  url "https://github.com/lamminhthien-org/git_studio_rust_tauri/releases/download/v#{version}/Git-Studio_#{version}_macos_#{arch}.dmg"
+  url "https://github.com/lamminhthien-org/git_studio_rust_tauri/releases/download/v#{version}/Git-Studio_1.1.12_macos_#{arch}.dmg"
   name "Git Studio"
   desc "Fast, cross-platform Git client built with Rust & Tauri v2"
   homepage "https://github.com/lamminhthien-org/git_studio_rust_tauri"

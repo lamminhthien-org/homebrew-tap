@@ -1,19 +1,19 @@
 class Liteclient < Formula
   desc "Unofficial lightweight desktop GUI wrapper for Postman CLI built with Tauri v2 and Rust"
   homepage "https://github.com/lamminhthien-org/liteclient"
-  version "1.7.3"
+  version "1.7.4"
 
   depends_on :linux
 
   on_linux do
     on_intel do
       url "https://github.com/lamminhthien-org/liteclient/releases/download/v#{version}/LiteClient_#{version}_amd64.AppImage"
-      sha256 "9373fb5f88ddf106a3de5eaf997138dcaab0b4d171771c3696e215ee7fd0deb4"
+      sha256 "f80db3988378422fccb348f04b6850041c4239fb527b9e2553bb484938043014"
     end
 
     on_arm do
       url "https://github.com/lamminhthien-org/liteclient/releases/download/v#{version}/LiteClient_#{version}_aarch64.AppImage"
-      sha256 "0d5dad32f4a4865bcd6b8385f647ef46bd38feeae0224000c66215d9fc0f122b"
+      sha256 "32a0579778dfb8c3ed09acb4df3a6554fd23ace4abfe650c24252c59b7df6235"
     end
   end
 

@@ -1,9 +1,9 @@
 cask "liteclient" do
   arch arm: "aarch64", intel: "x64"
 
-  version "1.7.3"
-  sha256 arm:   "fe38207fc127b368e00f7189a8b6c82bf98c40ba4bf238ae43874a1053069e2f",
-         intel: "7a1b6903c179031c9dfed871b1c73506e9227d668d9f76fa65fbe2a182d73bda"
+  version "1.7.4"
+  sha256 arm:   "b82fe7f58e7e34ca70960409470dbd28f2aeafebcfc3a0f641c60cde00fe3f03",
+         intel: "5f82d3d2976c75aa4593d3651124bc8f305538093597ddeacacc28de449dab2c"
 
   url "https://github.com/lamminhthien-org/liteclient/releases/download/v#{version}/LiteClient_#{version}_#{arch}.dmg"
   name "LiteClient"

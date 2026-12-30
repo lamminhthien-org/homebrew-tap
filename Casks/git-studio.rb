@@ -1,9 +1,9 @@
 cask "git-studio" do
   arch arm: "arm64", intel: "amd64"
 
-  version "1.1.18"
-  sha256 arm:   "7da74dc45c0894c3d7b5d88f32adb89d1021f14397087f49ed80af0787bcf8b3",
-         intel: "638d2393441e1bb08fa0f391b017154c2cd93766e5473f3164e7fdcbedb857d5"
+  version "1.1.16"
+  sha256 arm:   "b7db204e30cbd7df1d1e83c75ea7f71429dec3ef5d3acaf75a51f60469c40d73",
+         intel: "be85ff0b54363e19a44e235125289b5a34cf8b6c7a6c3b42c8f0956ae8955779"
 
   url "https://github.com/lamminhthien-org/git_studio_rust_tauri/releases/download/v#{version}/Git-Studio_#{version}_macos_#{arch}.dmg"
   name "Git Studio"

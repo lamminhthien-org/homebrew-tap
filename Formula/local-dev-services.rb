@@ -1,19 +1,19 @@
 class LocalDevServices < Formula
   desc "Cross-platform local development service manager without Docker or root privileges"
   homepage "https://github.com/lamminhthien-org/local-dev-services"
-  version "1.0.0"
+  version "1.0.1"
 
   depends_on :linux
 
   on_linux do
     on_intel do
       url "https://github.com/lamminhthien-org/local-dev-services/releases/download/v#{version}/Local-Dev-Services_0.1.0_linux_amd64.AppImage"
-      sha256 "8e97d6bfb0181093ec640547208f8bcc79af972a3dc1aee26af9b9c2d7c6241e"
+      sha256 "4c6099eb47d3a96ddc0e7355d8015be60addbb438f8e3fdc7d361b78c25eb407"
     end
 
     on_arm do
       url "https://github.com/lamminhthien-org/local-dev-services/releases/download/v#{version}/Local-Dev-Services_0.1.0_linux_arm64.AppImage"
-      sha256 "4d4291de8e55cd5410b838e31b64c2b0662c516e65ada7a19529f6765fd467bc"
+      sha256 "8d601f11c530436dfaa7dca2735c8741ac66f7c98e91ef15943c48a7e717310c"
     end
   end
 
